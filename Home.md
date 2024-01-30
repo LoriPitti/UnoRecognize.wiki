@@ -7,7 +7,7 @@
 
 Group of cards and  unknown object are recognized too.
 
-# TO START: 
+# To Start: 
 *  select the file from _training_ or _testing_ directory and execute _starter.mat_
  * _analyze_results.m_ must be started only to generate confcharts of all the 30 images.
 
@@ -17,3 +17,8 @@ Group of cards and  unknown object are recognized too.
 * Colors are classified with a _knn classifier_
 * Symbols are classified with a _template-matching_ algorithm
  
+# Accuracy and limitations
+* is assumed that a card in a group of cards can be rocognized only if the _center oval_ and _top-left corner_ are visible. 
+* is assumed that the _back cards_ are recognized only if the reflection on it is not homogeneous
+* The accuracy of the _color claffier_ depends on the variance of the hue of the dataset pixels _(dataset/colors)_
+* The accuracy of the _symbol classifier_ depends on the quality and sharpness of the template imgs   _(dataset/templates)_
