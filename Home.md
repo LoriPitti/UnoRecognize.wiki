@@ -13,7 +13,7 @@ Group of cards and  unknown object are recognized too.
 
 
 # main concepts
-* segmentation is made with a combination of _binarization_ on _V (hsv)_, _CB(YcbCr)_ and _CR(YcbCr)_
+* segmentation is made with a combination of _binarization_ on _V(hsv)_, _CB(YcbCr)_ and _CR(YcbCr)_
 * Colors are classified with a _knn classifier_
 * Symbols are classified with a _template-matching_ algorithm
  
@@ -21,4 +21,4 @@ Group of cards and  unknown object are recognized too.
 * is assumed that a card in a group of cards can be rocognized only if the _center oval_ and _top-left corner_ are visible. 
 * is assumed that the _back cards_ are recognized only if the reflection on it is not homogeneous
 * The accuracy of the _color claffier_ depends on the variance of the hue of the dataset pixels _(dataset/colors)_
-* The accuracy of the _symbol classifier_ depends on the quality and sharpness of the template imgs   _(dataset/templates)_
+* The accuracy of the _symbol algorithm depends on the quality and sharpness of the template imgs   _(dataset/templates)_
