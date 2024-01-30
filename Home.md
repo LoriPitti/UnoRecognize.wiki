@@ -14,6 +14,6 @@ Group of cards and  unknown object are recognized too.
 
 # main concepts
 * segmentation is made with a combination of _binarization_ on _V (hsv)_, _CB(YcbCr)_ and _CR(YcbCr)_
-* Colors are classified with a _knn classifier _
+* Colors are classified with a _knn classifier_
 * Symbols are classified with a _template-matching_ algorithm
  
