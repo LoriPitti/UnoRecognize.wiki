@@ -8,6 +8,6 @@
 Group of cards and  unknown object are recognized too.
 
 # TO START: 
-##*  select the directory of the file and execute _starter.mat_
-## * _analyze_results.m_ must be started only to generate confcharts of all the 30 images.
+*  select the directory of the file and execute _starter.mat_
+ * _analyze_results.m_ must be started only to generate confcharts of all the 30 images.
  
